@@ -1,78 +1,63 @@
-<h1 align="center">Hi, I'm Anjali P 👋</h1>
-<h3 align="center">Full Stack Developer · .NET · Angular · Linux · DevOps · AI</h3>
+# Hi, I'm Anjali P 👋
 
-<p align="center">
-Full Stack Developer with 3.9 years of experience building and supporting production web applications with Angular, REST APIs and PostgreSQL.
-I build with <b>C# / ASP.NET Core</b>, deploy with <b>Docker, Kubernetes, Terraform, Ansible and GitHub Actions</b>, and add <b>AI features</b> on large language model APIs.
-</p>
+**Full Stack Developer · Angular · .NET · Python · PostgreSQL**
 
-<p align="center">
-📍 Al-Khor, Qatar · 💼 <a href="https://www.linkedin.com/in/anjali-p-a2b30819b/">LinkedIn</a> · 📧 <a href="mailto:anjalianjanam1999@gmail.com">anjalianjanam1999@gmail.com</a> · 🌍 Open to opportunities in Qatar
-</p>
+I have 3.5+ years of experience building production web apps, mostly in Angular and Node.js, for ESG compliance and travel companies. In my own projects I build the whole product: Angular frontends, ASP.NET Core and FastAPI backends, AI features, tests and CI/CD.
+
+📍 Al-Khor, Qatar · **Open to full stack, frontend and backend roles in Qatar**
+
+[LinkedIn](https://www.linkedin.com/in/anjali-p-a2b30819b/) · [Email](mailto:anjalianjanam1999@gmail.com)
 
 ---
 
-## 🚀 Featured projects
+## Featured projects
 
-### 🎧 [SmartSupport AI – Customer Support Platform](https://github.com/1999Anjali1/ai-customer-support-platform)
-**ASP.NET Core 10 · Angular 22 · PostgreSQL + pgvector · SignalR · Microsoft.Extensions.AI · Docker · Playwright**
+### [Smart Expense Tracker](https://github.com/1999Anjali1/expense-tracker) · [Live demo](https://expense-tracker-nksc.onrender.com)
+`Angular 22` `FastAPI` `Python` `PostgreSQL` `Docker` `GitHub Actions`
 
-- **AI support agent with tool calling** – reads bills, changes plans and opens tickets through secure C# tools; business rules enforced in code
-- **RAG** over the help centre: hybrid vector (pgvector HNSW) + PostgreSQL full-text search merged with Reciprocal Rank Fusion, answers show sources
-- **Live hand-over to human agents** over SignalR, with AI handover summaries and suggested replies; AI answers stream token by token
-- Arabic & English with automatic RTL, LLM-classified sentiment/topic analytics, JWT roles, Docker Compose, GitHub Actions CI + Playwright E2E
+A personal finance app that turns bank SMS and receipt photos into expenses.
 
-### 🧳 [Safar – Tour Booking Platform](https://github.com/1999Anjali1/safar-travel-booking)
-**ASP.NET Core 10 · Angular 22 · PostgreSQL · Docker · Kubernetes · Terraform · Ansible · Groq AI**
+- Works offline as an installable app, in English and Arabic (right-to-left)
+- Rotating refresh tokens, two-factor login and shared household accounts
+- Tested on SQLite and PostgreSQL in CI
 
-- Clean Architecture .NET API with EF Core migrations, JWT refresh tokens and a real-time SignalR staff dashboard
-- No overselling: optimistic concurrency on PostgreSQL, proven by a test of 8 simultaneous bookings on a 3-seat trip
-- **AI trip planner** – customers describe a trip in plain words; an LLM picks matching departures, and every answer is checked against the real catalogue
-- Deployment as code: Kubernetes (Kustomize), Terraform for Azure (AKS, ACR, PostgreSQL) and Ansible for Ubuntu servers – CI deploys to a real cluster and server on every push
+*Demo login: `demo@example.com` / `demo12345`. The free server can take about a minute to wake up.*
 
-### 🤖 EMS Suite – AI-powered Employee Management System
-**Angular 21 · Node.js / Express · PostgreSQL (Neon) · Groq LLaMA 3.3 · Vercel · Render**
-[Frontend](https://github.com/1999Anjali1/employee-management-frontend) · [Backend](https://github.com/1999Anjali1/employee-management-backend) · [Live demo](https://employee-management-frontend-ivory-ten.vercel.app)
+### [SmartSupport AI](https://github.com/1999Anjali1/ai-customer-support-platform)
+`ASP.NET Core 10` `Angular 22` `PostgreSQL + pgvector` `SignalR` `Playwright`
 
-- AI HR chatbot, salary suggestions, employee insights and a PDF resume parser that auto-fills the employee form
-- JWT authentication, email password reset, Chart.js dashboards
+A customer support platform where an AI agent answers questions, takes action, and hands over to a person when needed.
 
----
+- The agent calls C# functions to read bills, change plans and open tickets; business rules are enforced in code, not in the prompt
+- Answers come from the help centre using hybrid vector and keyword search, with sources shown
 
-## 💼 Experience
+<a href="https://github.com/1999Anjali1/ai-customer-support-platform"><img src="https://raw.githubusercontent.com/1999Anjali1/ai-customer-support-platform/main/docs/screenshots/2-customer-with-agent.png" alt="SmartSupport AI customer chat with a human agent" width="700"></a>
 
-- **Full Stack Developer – Redefine Technologies** (Jul 2024 – Sep 2026) · ESG compliance & risk management platform. Built SafeIQ end to end, plus safety modules HazardPro, AlertPro, InspectPro and CareIQ (Angular, Node.js, Strapi, PostgreSQL)
-- **Software Engineer – Benzy Infotech** (Feb 2023 – Jun 2024) · TravelTech B2C and B2B platforms in Angular
+### [Safar Travel Booking](https://github.com/1999Anjali1/safar-travel-booking)
+`ASP.NET Core 10` `Angular 22` `PostgreSQL` `Kubernetes` `Terraform` `Ansible`
 
----
+A tour booking platform with an AI trip planner and a live staff dashboard.
 
-## 🛠️ Tech stack
+- Prevents overselling: a test fires 8 bookings at once at a 3-seat trip, and exactly 3 succeed
+- 71 backend tests, with the integration tests running against a real PostgreSQL database
 
-**Backend** &nbsp;
-<img src="https://skillicons.dev/icons?i=cs,dotnet,nodejs,express,nestjs" />
+<a href="https://github.com/1999Anjali1/safar-travel-booking"><img src="https://raw.githubusercontent.com/1999Anjali1/safar-travel-booking/main/docs/screenshots/explore.png" alt="Safar trip listing page" width="700"></a>
 
-**Frontend** &nbsp;
-<img src="https://skillicons.dev/icons?i=angular,ts,js,html,css,tailwind" />
-
-**DevOps & Cloud** &nbsp;
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,ansible,githubactions,azure,nginx" />
-
-**Linux** &nbsp;
-<img src="https://skillicons.dev/icons?i=linux,ubuntu,bash" />
-
-**Databases** &nbsp;
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" />
-
-**Tools** &nbsp;
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
-
-**AI:** LLM integration (Groq, OpenAI-compatible APIs), prompt design, structured JSON output, grounding and validation
+**More:** [PTW Management System](https://github.com/1999Anjali1/ptw-management-system) (.NET, Angular) · [EMS Suite](https://github.com/1999Anjali1/employee-management-frontend) (Angular, Node.js)
 
 ---
 
-## 📊 GitHub stats
+## Experience
 
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=1999Anjali1&show_icons=true&theme=tokyonight" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=1999Anjali1&layout=compact&theme=tokyonight" />
-</p>
+- **Full Stack Developer, Redefine Technologies** (Jul 2024 – Sep 2026): ESG compliance and risk management platform, using Angular, Node.js, Strapi and PostgreSQL
+- **Software Engineer, Benzy Infotech** (Feb 2023 – Jun 2024): B2C and B2B travel platforms in Angular
+
+## Tech stack
+
+| | |
+|---|---|
+| **Frontend** | Angular, TypeScript, RxJS, Tailwind CSS |
+| **Backend** | Node.js, Express, NestJS, C# / ASP.NET Core, Python / FastAPI |
+| **Data** | PostgreSQL, pgvector |
+| **AI** | Tool calling, RAG, structured output |
+| **DevOps** | Docker, GitHub Actions, Kubernetes, Terraform, Ansible, Linux |
