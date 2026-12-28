@@ -1,63 +1,28 @@
-# Hi, I'm Anjali P 👋
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" width="100%" alt="Anjali P, Full Stack Developer. Angular, .NET and Python. Al-Khor, Qatar. Open to full stack, frontend and backend roles."></picture>
 
-**Full Stack Developer · Angular · .NET · Python · PostgreSQL**
+<p align="center">
+<a href="https://www.linkedin.com/in/anjali-p-a2b30819b/"><b>LinkedIn</b></a> &nbsp;·&nbsp; <a href="mailto:anjalianjanam1999@gmail.com"><b>Email</b></a> &nbsp;·&nbsp; <a href="https://expense-tracker-nksc.onrender.com"><b>Try my live demo</b></a>
+</p>
 
-I have 3.5+ years of experience building production web apps, mostly in Angular and Node.js, for ESG compliance and travel companies. In my own projects I build the whole product: Angular frontends, ASP.NET Core and FastAPI backends, AI features, tests and CI/CD.
-
-📍 Al-Khor, Qatar · **Open to full stack, frontend and backend roles in Qatar**
-
-[LinkedIn](https://www.linkedin.com/in/anjali-p-a2b30819b/) · [Email](mailto:anjalianjanam1999@gmail.com)
-
----
+I have 3.5+ years of experience building production web apps, mostly in Angular and Node.js. In my own projects I build the whole product: frontend, API, database, AI features, tests and CI/CD.
 
 ## Featured projects
 
-### [Smart Expense Tracker](https://github.com/1999Anjali1/expense-tracker) · [Live demo](https://expense-tracker-nksc.onrender.com)
-`Angular 22` `FastAPI` `Python` `PostgreSQL` `Docker` `GitHub Actions`
+<p align="center">
+<a href="https://github.com/1999Anjali1/expense-tracker"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-expense-tracker-dark.svg"><img src="profile/cards/project-expense-tracker-light.svg" width="49%" alt="Smart Expense Tracker: Turns bank SMS and receipts into expenses, even offline. Angular · FastAPI · PostgreSQL"></picture></a>
+<a href="https://github.com/1999Anjali1/ai-customer-support-platform"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-smartsupport-dark.svg"><img src="profile/cards/project-smartsupport-light.svg" width="49%" alt="SmartSupport AI: AI support agent that takes action and hands over to people. Angular · .NET · pgvector"></picture></a>
+<a href="https://github.com/1999Anjali1/safar-travel-booking"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-safar-dark.svg"><img src="profile/cards/project-safar-light.svg" width="49%" alt="Safar Travel Booking: Tour booking with an AI planner and no overselling. Angular · .NET · Kubernetes"></picture></a>
+<a href="https://github.com/1999Anjali1/employee-management-frontend"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-ems-dark.svg"><img src="profile/cards/project-ems-light.svg" width="49%" alt="EMS Suite: Employee management with AI-assisted HR tools. Angular · Node.js · PostgreSQL"></picture></a>
+</p>
 
-A personal finance app that turns bank SMS and receipt photos into expenses.
+**Live demos:** [Smart Expense Tracker](https://expense-tracker-nksc.onrender.com) (log in with `demo@example.com` / `demo12345`) · [EMS Suite](https://employee-management-frontend-ivory-ten.vercel.app). They run on free servers, so the first load can take about a minute.
 
-- Works offline as an installable app, in English and Arabic (right-to-left)
-- Rotating refresh tokens, two-factor login and shared household accounts
-- Tested on SQLite and PostgreSQL in CI
+**More:** [LEC Admissions Assistant](https://github.com/1999Anjali1/lec-admissions-assistant) (AI agent, FastAPI) · [PTW Management System](https://github.com/1999Anjali1/ptw-management-system) (.NET, Angular)
 
-*Demo login: `demo@example.com` / `demo12345`. The free server can take about a minute to wake up.*
+## Background
 
-### [SmartSupport AI](https://github.com/1999Anjali1/ai-customer-support-platform)
-`ASP.NET Core 10` `Angular 22` `PostgreSQL + pgvector` `SignalR` `Playwright`
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/experience-dark.svg"><img src="profile/cards/experience-light.svg" width="100%" alt="Experience: Full Stack Developer at Redefine Technologies, Jul 2024 to Sep 2026. Software Engineer at Benzy Infotech, Feb 2023 to Jun 2024."></picture>
 
-A customer support platform where an AI agent answers questions, takes action, and hands over to a person when needed.
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Tech stack: Angular, TypeScript, Tailwind, .NET, C#, Node.js, NestJS, Python, FastAPI, PostgreSQL, Docker, Kubernetes, Terraform, GitHub Actions"></picture>
 
-- The agent calls C# functions to read bills, change plans and open tickets; business rules are enforced in code, not in the prompt
-- Answers come from the help centre using hybrid vector and keyword search, with sources shown
-
-<a href="https://github.com/1999Anjali1/ai-customer-support-platform"><img src="https://raw.githubusercontent.com/1999Anjali1/ai-customer-support-platform/main/docs/screenshots/2-customer-with-agent.png" alt="SmartSupport AI customer chat with a human agent" width="700"></a>
-
-### [Safar Travel Booking](https://github.com/1999Anjali1/safar-travel-booking)
-`ASP.NET Core 10` `Angular 22` `PostgreSQL` `Kubernetes` `Terraform` `Ansible`
-
-A tour booking platform with an AI trip planner and a live staff dashboard.
-
-- Prevents overselling: a test fires 8 bookings at once at a 3-seat trip, and exactly 3 succeed
-- 71 backend tests, with the integration tests running against a real PostgreSQL database
-
-<a href="https://github.com/1999Anjali1/safar-travel-booking"><img src="https://raw.githubusercontent.com/1999Anjali1/safar-travel-booking/main/docs/screenshots/explore.png" alt="Safar trip listing page" width="700"></a>
-
-**More:** [PTW Management System](https://github.com/1999Anjali1/ptw-management-system) (.NET, Angular) · [EMS Suite](https://github.com/1999Anjali1/employee-management-frontend) (Angular, Node.js)
-
----
-
-## Experience
-
-- **Full Stack Developer, Redefine Technologies** (Jul 2024 – Sep 2026): ESG compliance and risk management platform, using Angular, Node.js, Strapi and PostgreSQL
-- **Software Engineer, Benzy Infotech** (Feb 2023 – Jun 2024): B2C and B2B travel platforms in Angular
-
-## Tech stack
-
-| | |
-|---|---|
-| **Frontend** | Angular, TypeScript, RxJS, Tailwind CSS |
-| **Backend** | Node.js, Express, NestJS, C# / ASP.NET Core, Python / FastAPI |
-| **Data** | PostgreSQL, pgvector |
-| **AI** | Tool calling, RAG, structured output |
-| **DevOps** | Docker, GitHub Actions, Kubernetes, Terraform, Ansible, Linux |
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="100%" alt="Languages by code size: Python 32%, TypeScript 27%, C# 22%, HTML 12%, Other 6%"></picture>
