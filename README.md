@@ -1,26 +1,87 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/art/banner-dark.svg"><img src="profile/art/banner-light.svg" width="100%" alt="Anjali P, full stack developer. Illustration of a dhow sailing from the palms of Kerala to the skyline of Qatar."></picture>
+<h1 align="center">Hi, I'm Anjali P</h1>
+<h3 align="center">Full Stack Developer · Angular · .NET · Python · DevOps · AI</h3>
 
 <p align="center">
-<a href="https://www.linkedin.com/in/anjali-p-a2b30819b/"><b>LinkedIn</b></a> &nbsp;·&nbsp; <a href="mailto:anjalianjanam1999@gmail.com"><b>Email</b></a> &nbsp;·&nbsp; <a href="https://expense-tracker-nksc.onrender.com"><b>Try my live demo</b></a>
+Full Stack Developer with 3.5+ years of experience building and supporting production web applications with Angular, REST APIs and PostgreSQL.
+I build with <b>C# / ASP.NET Core</b> and <b>Python / FastAPI</b>, deploy with <b>Docker, Kubernetes, Terraform, Ansible and GitHub Actions</b>, and add <b>AI features</b> on large language model APIs.
 </p>
-
-I have 3.5+ years of experience building production web apps, mostly in Angular and Node.js. I'm in Al-Khor, Qatar, and open to full stack, frontend and backend roles.
-
-## Projects
 
 <p align="center">
-<a href="https://github.com/1999Anjali1/expense-tracker"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/art/expense-dark.svg"><img src="profile/art/expense-light.svg" width="49%" alt="Smart Expense Tracker: reads bank SMS and tracks spending. Angular, FastAPI, PostgreSQL"></picture></a>
-<a href="https://github.com/1999Anjali1/ai-customer-support-platform"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/art/support-dark.svg"><img src="profile/art/support-light.svg" width="49%" alt="SmartSupport AI: AI support agent in English and Arabic with human backup. Angular, .NET, pgvector"></picture></a>
-<a href="https://github.com/1999Anjali1/safar-travel-booking"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/art/safar-dark.svg"><img src="profile/art/safar-light.svg" width="49%" alt="Safar Travel Booking: AI trip planner. Angular, .NET, Kubernetes"></picture></a>
-<a href="https://github.com/1999Anjali1/employee-management-frontend"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/art/ems-dark.svg"><img src="profile/art/ems-light.svg" width="49%" alt="EMS Suite: employee management with AI help for HR. Angular, Node.js, PostgreSQL"></picture></a>
+Al-Khor, Qatar · <a href="https://www.linkedin.com/in/anjali-p-a2b30819b/">LinkedIn</a> · <a href="mailto:anjalianjanam1999@gmail.com">anjalianjanam1999@gmail.com</a> · Open to opportunities in Qatar
 </p>
 
-**Live demos:** [Smart Expense Tracker](https://expense-tracker-nksc.onrender.com) (log in with `demo@example.com` / `demo12345`) · [EMS Suite](https://employee-management-frontend-ivory-ten.vercel.app). They run on free servers, so the first load can take about a minute.
+---
 
-**More:** [LEC Admissions Assistant](https://github.com/1999Anjali1/lec-admissions-assistant) (AI agent, FastAPI) · [PTW Management System](https://github.com/1999Anjali1/ptw-management-system) (.NET, Angular)
+## Featured projects
 
-## The journey so far
+### [Smart Expense Tracker – Personal Finance App](https://github.com/1999Anjali1/expense-tracker)
+**FastAPI · Python · Angular 22 · PostgreSQL · Docker · GitHub Actions**
+[Live demo](https://expense-tracker-nksc.onrender.com) (log in with `demo@example.com` / `demo12345`; the first load can take about a minute)
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/art/voyage-dark.svg"><img src="profile/art/voyage-light.svg" width="100%" alt="Benzy Infotech, software engineer, 2023 to 2024. Redefine Technologies, full stack developer, 2024 to 2026. Now in Al-Khor, Qatar, and open to work."></picture>
+- Turns **bank SMS and receipt photos** into categorised expenses, with budgets, reports and shared household accounts
+- Secure login: short-lived JWT access tokens, rotating refresh tokens and two-factor authentication
+- Installable app that works offline, in English and Arabic with a right-to-left layout
+- 400+ backend tests, run on SQLite and PostgreSQL in GitHub Actions
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/art/stack-dark.svg"><img src="profile/art/stack-light.svg" width="100%" alt="Tech stack, drawn as containers on a cargo ship: Angular, TypeScript, RxJS, Tailwind, C# .NET, Node.js, NestJS, Python, FastAPI, PostgreSQL, Docker, Kubernetes, Terraform, GitHub Actions, AI and RAG"></picture>
+### [SmartSupport AI – Customer Support Platform](https://github.com/1999Anjali1/ai-customer-support-platform)
+**ASP.NET Core 10 · Angular 22 · PostgreSQL + pgvector · SignalR · Microsoft.Extensions.AI · Docker · Playwright**
+
+- **AI support agent with tool calling** – reads bills, changes plans and opens tickets through secure C# tools; business rules enforced in code
+- **RAG** over the help centre: hybrid vector (pgvector HNSW) + PostgreSQL full-text search merged with Reciprocal Rank Fusion, answers show sources
+- **Live hand-over to human agents** over SignalR, with AI handover summaries and suggested replies; AI answers stream token by token
+- Arabic & English with automatic RTL, LLM-classified sentiment/topic analytics, JWT roles, Docker Compose, GitHub Actions CI + Playwright E2E
+
+### [Safar – Tour Booking Platform](https://github.com/1999Anjali1/safar-travel-booking)
+**ASP.NET Core 10 · Angular 22 · PostgreSQL · Docker · Kubernetes · Terraform · Ansible · Groq AI**
+
+- Clean Architecture .NET API with EF Core migrations, JWT refresh tokens and a real-time SignalR staff dashboard
+- No overselling: optimistic concurrency on PostgreSQL, proven by a test of 8 simultaneous bookings on a 3-seat trip
+- **AI trip planner** – customers describe a trip in plain words; an LLM picks matching departures, and every answer is checked against the real catalogue
+- Deployment as code: Kubernetes (Kustomize), Terraform for Azure (AKS, ACR, PostgreSQL) and Ansible for Ubuntu servers – CI deploys to a test Kubernetes cluster on every push
+
+### EMS Suite – AI-powered Employee Management System
+**Angular 21 · Node.js / Express · PostgreSQL (Neon) · Groq LLaMA 3.3 · Vercel · Render**
+[Frontend](https://github.com/1999Anjali1/employee-management-frontend) · [Backend](https://github.com/1999Anjali1/employee-management-backend) · [Live demo](https://employee-management-frontend-ivory-ten.vercel.app)
+
+- AI HR chatbot, salary suggestions, employee insights and a PDF resume parser that auto-fills the employee form
+- JWT authentication, email password reset, Chart.js dashboards
+
+---
+
+## Experience
+
+- **Full Stack Developer – Redefine Technologies** (Jul 2024 – Sep 2026) · ESG compliance & risk management platform. Built SafeIQ end to end, plus safety modules HazardPro, AlertPro, InspectPro and CareIQ (Angular, Node.js, Strapi, PostgreSQL)
+- **Software Engineer – Benzy Infotech** (Feb 2023 – Jun 2024) · TravelTech B2C and B2B platforms in Angular
+
+---
+
+## Tech stack
+
+**Backend** &nbsp;
+<img src="https://skillicons.dev/icons?i=cs,dotnet,python,fastapi,nodejs,express,nestjs" />
+
+**Frontend** &nbsp;
+<img src="https://skillicons.dev/icons?i=angular,ts,js,html,css,tailwind" />
+
+**DevOps & Cloud** &nbsp;
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,ansible,githubactions,azure,nginx" />
+
+**Linux** &nbsp;
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,bash" />
+
+**Databases** &nbsp;
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" />
+
+**Tools** &nbsp;
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
+
+**AI:** LLM integration (Groq, OpenAI-compatible APIs), prompt design, structured JSON output, grounding and validation
+
+---
+
+## GitHub stats
+
+<p align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=1999Anjali1&show_icons=true&theme=tokyonight" alt="GitHub stats" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=1999Anjali1&layout=compact&theme=tokyonight" alt="Most used languages" />
+</p>
