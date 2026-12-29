@@ -78,12 +78,3 @@ Al-Khor, Qatar · <a href="https://www.linkedin.com/in/anjali-p-a2b30819b/">Link
 <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
 
 **AI:** LLM integration (Groq, OpenAI-compatible APIs), prompt design, structured JSON output, grounding and validation
-
----
-
-## GitHub stats
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=1999Anjali1&show_icons=true&theme=tokyonight" alt="GitHub stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=1999Anjali1&layout=compact&theme=tokyonight" alt="Most used languages" />
-</p>
