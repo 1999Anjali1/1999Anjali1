@@ -16,6 +16,7 @@ Al-Khor, Qatar · <a href="https://www.linkedin.com/in/anjali-p-a2b30819b/">Link
 
 ### [Smart Expense Tracker – Personal Finance App](https://github.com/1999Anjali1/expense-tracker)
 **FastAPI · Python · Angular 22 · PostgreSQL · Docker · GitHub Actions**
+
 [Live demo](https://expense-tracker-nksc.onrender.com) (log in with `demo@example.com` / `demo12345`; the first load can take about a minute)
 
 - Turns **bank SMS and receipt photos** into categorised expenses, with budgets, reports and shared household accounts
@@ -41,6 +42,7 @@ Al-Khor, Qatar · <a href="https://www.linkedin.com/in/anjali-p-a2b30819b/">Link
 
 ### EMS Suite – AI-powered Employee Management System
 **Angular 21 · Node.js / Express · PostgreSQL (Neon) · Groq LLaMA 3.3 · Vercel · Render**
+
 [Frontend](https://github.com/1999Anjali1/employee-management-frontend) · [Backend](https://github.com/1999Anjali1/employee-management-backend) · [Live demo](https://employee-management-frontend-ivory-ten.vercel.app)
 
 - AI HR chatbot, salary suggestions, employee insights and a PDF resume parser that auto-fills the employee form
