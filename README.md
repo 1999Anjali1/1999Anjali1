@@ -40,13 +40,14 @@ Al-Khor, Qatar · <a href="https://www.linkedin.com/in/anjali-p-a2b30819b/">Link
 - **AI trip planner** – customers describe a trip in plain words; an LLM picks matching departures, and every answer is checked against the real catalogue
 - Deployment as code: Kubernetes (Kustomize), Terraform for Azure (AKS, ACR, PostgreSQL) and Ansible for Ubuntu servers – CI deploys to a test Kubernetes cluster on every push
 
-### EMS Suite – AI-powered Employee Management System
-**Angular 21 · Node.js / Express · PostgreSQL (Neon) · Groq LLaMA 3.3 · Vercel · Render**
+### EMS Suite – HR Management System
+**Angular 21 · Tailwind CSS · Node.js / Express · PostgreSQL · AI agent · GitHub Actions**
 
-[Frontend](https://github.com/1999Anjali1/employee-management-frontend) · [Backend](https://github.com/1999Anjali1/employee-management-backend) · [Live demo](https://employee-management-frontend-ivory-ten.vercel.app)
+[Frontend](https://github.com/1999Anjali1/employee-management-frontend) · [Backend](https://github.com/1999Anjali1/employee-management-backend) · [Live demo](https://employee-management-frontend-ivory-ten.vercel.app) (one-click demo logins; the first load can take about a minute)
 
-- AI HR chatbot, salary suggestions, employee insights and a PDF resume parser that auto-fills the employee form
-- JWT authentication, email password reset, Chart.js dashboards
+- Three roles with server-side permissions, leave approvals, document expiry alerts and an audit log
+- **AI agent** that uses only the data each user may see, and never acts without confirmation
+- 49 automated tests, including two managers deciding the same request at once
 
 ---
 
